@@ -88,7 +88,7 @@ spec:
             severity: warning
             type: calico-typha
           annotations:
-            summary: Typha unusual write latency (instance {{ $labels.cluster }})
+            summary: Typha unusual write latency (cluster {{ $labels.cluster }})
             description: "Typha client latency is growing (write operations > 100ms)\n  VALUE = {{ $value }}\n  LABELS = {{ $labels }}"
 
         - alert: TyphaErrorsWhileLoggingHigh
