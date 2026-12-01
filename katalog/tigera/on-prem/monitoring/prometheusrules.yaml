@@ -66,7 +66,7 @@ spec:
             type: calico-node
           annotations:
             description: "Calico node pod {{ $labels.pod }} ({{ $labels.instance }}) has seen {{ $value }} errors while logging within the last ten minutes"
-            summary: "A high number of errors within Felix while loggging are happening"
+            summary: "A high number of errors within Felix while logging are happening"
 
         # Calico Typha (Datastore)
         # https://projectcalico.docs.tigera.io/reference/typha/prometheus
@@ -99,4 +99,4 @@ spec:
             type: calico-node
           annotations:
             description: "Typha pod {{ $labels.pod }} ({{ $labels.instance }}) has seen {{ $value }} errors while logging within the last ten minutes"
-            summary: "A high number of errors within Typha while loggging are happening"
+            summary: "A high number of errors within Typha while logging are happening"
