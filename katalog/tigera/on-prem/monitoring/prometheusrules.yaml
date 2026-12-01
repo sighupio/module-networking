@@ -66,7 +66,7 @@ spec:
             type: calico-node
           annotations:
             description: "Calico node pod {{ $labels.pod }} ({{ $labels.instance }}) has seen {{ $value }} errors while logging within the last ten minutes"
-            summary: "A high number of errors within Felix while loggging are happening"
+            summary: "A high number of errors within Felix while logging are happening"
 
         # Calico Typha (Datastore)
         # https://projectcalico.docs.tigera.io/reference/typha/prometheus
@@ -88,7 +88,7 @@ spec:
             severity: warning
             type: calico-typha
           annotations:
-            summary: Typha unusual write latency (instance {{ $labels.cluster }})
+            summary: Typha unusual write latency (cluster {{ $labels.cluster }})
             description: "Typha client latency is growing (write operations > 100ms)\n  VALUE = {{ $value }}\n  LABELS = {{ $labels }}"
 
         - alert: TyphaErrorsWhileLoggingHigh
@@ -99,4 +99,4 @@ spec:
             type: calico-node
           annotations:
             description: "Typha pod {{ $labels.pod }} ({{ $labels.instance }}) has seen {{ $value }} errors while logging within the last ten minutes"
-            summary: "A high number of errors within Typha while loggging are happening"
+            summary: "A high number of errors within Typha while logging are happening"
